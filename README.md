@@ -4,6 +4,10 @@ Turn off the rainbow "light show" on an MSI GE66 Raider under Ubuntu: lightbar o
 
 > **Experimental.** These scripts write raw HID reports to the laptop's RGB controllers. They were written for one machine and have been verified only there. They are unofficial and not affiliated with MSI or SteelSeries. Use at your own risk, and no warranty is given.
 
+## Demo
+
+[Watch it on YouTube](https://youtu.be/0OmqFipTi98)
+
 ## Verified on
 
 | | |
